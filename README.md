@@ -1,16 +1,35 @@
-## Hi there 👋
+# Hi, I'm Saksham Kaushish 👋
 
-<!--
-**SakshamKaushish27/SakshamKaushish27** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a second-year Computer Science student. I'm curious about how things work under the hood, and I'm using this year to get better at coding, problem-solving, and building real projects.
 
-Here are some ideas to get you started:
+## 🔨 What I'm working on
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **[DevDash](https://github.com/YOUR-USERNAME/devdash)**: a dashboard that turns any GitHub username into a visual summary of repos, languages, and activity
+- 📚 Currently learning: [React, REST APIs, Git workflows, Data Structures & Algorithms]
+
+## 🛠️ Tech I use
+
+**Languages:** [Python · Java · C++ · JavaScript · HTML · CSS]
+**Tools:** Git · GitHub · VS Code
+**Interests:** Web development · Problem solving · [AI/ML · Backend · Open source] ·  App development
+
+## 📂 Featured projects
+
+| Project | What it does | Links |
+|---|---|---|
+| [DevDash](https://github.com/SakshamKaushish27/DevDash) | GitHub activity dashboard with charts and daily goals. A clean dashboard that turns any GitHub username into a visual summary of repos, languages, and recent activity
+
+## 🎯 Goals for this year
+
+- Build and ship a new project every few weeks
+- Get stronger at Data Structures & Algorithms
+- Make my first open-source contribution
+- Write cleaner, better-tested code
+
+## 📫 Get in touch
+
+- LinkedIn: [https://www.linkedin.com/in/saksham-kaushish-76b366367/]
+- Email: [sakshamkaushish27@gmail.com]
+
+---
+*Curious, learning, and building one commit at a time.*
