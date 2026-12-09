@@ -18,7 +18,7 @@ I'm a second-year Computer Science student. I'm curious about how things work un
 | Project | What it does | Links |
 |---|---|---|
 | [DevDash](https://github.com/SakshamKaushish27/DevDash) | GitHub activity dashboard with charts and daily goals. A clean dashboard that turns any GitHub username into a visual summary of repos, languages, and recent activity|
-| [TidyUp](https://github.com/SakshamKaushish27/TidyUp) | Tidy Up is used to tidy up your folder. It arranges your files into sorted format so you can access them eaily once needed.|
+| [TidyUp](https://github.com/SakshamKaushish27/TidyUp) | Tidy Up is used to tidy up your folder. It arranges your files into sorted format so you can access them easily once needed.|
 
 ## 🎯 Goals for this year
 
